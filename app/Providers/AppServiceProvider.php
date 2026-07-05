@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use Illuminate\Support\Facades\URL;
 use App\Models\Cabin;
 use App\Observers\CabinObserver;
 use Illuminate\Support\ServiceProvider;
